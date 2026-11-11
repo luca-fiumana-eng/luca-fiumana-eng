@@ -122,16 +122,4 @@ Machine Learning approaches for identifying anomalous patterns in financial data
 
 ---
 
-# PROFESSIONAL INTERESTS
 
-Mechanical Engineering · Robotics · UAV Systems · Mechatronics · Machine Learning · Predictive Analytics · Generative AI · Intelligent Systems
-
----
-
-# CONTACT
-
-- **GitHub:** [github.com/luca-fiumana-eng](https://github.com/luca-fiumana-eng)
-- **LinkedIn:** [Add LinkedIn profile]
-- **Email:** [Add professional email]
-
-*This portfolio showcases selected professional experience and technical projects. Confidential company information, proprietary designs and restricted data are intentionally excluded.*
