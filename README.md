@@ -1,54 +1,131 @@
-# Luca Fiumana
+<h1 align="center">Luca Fiumana</h1>
 
-### Mechanical Engineering · Robotics & Mechatronics · Data Science & AI
+<p align="center"><strong>Mechanical Engineering · Robotics &amp; Mechatronics · Data Science &amp; AI</strong></p>
 
-<p align="center"><strong>Engineering from physical architecture to models, control systems and data-driven analysis.</strong></p>
+**Engineering intelligent systems. From physical design to data-driven innovation.**
 
-Mechanical engineer with 10+ years of experience in product development, R&D and mechanical design. My work spans UAVs, mechatronics, vehicle systems and electric powertrain integration, with additional applied work and advanced study in Data Science and Business Analytics.
+I am an engineer with 10+ years of experience in mechanical engineering, R&D, product development, robotics and mechatronics, complemented by advanced education and practical experience in Data Science, Machine Learning and Business Analytics.
+
+My professional journey combines the development of physical products and intelligent systems with analytical and computational approaches to complex engineering and business problems.
+
+I am particularly interested in the intersection of engineering, intelligent systems and artificial intelligence.
 
 ---
 
-## 01 Mechanical Engineering & Product Development
+## 01 - MECHANICAL ENGINEERING & PRODUCT DEVELOPMENT
 
-Product architecture, 3D CAD, structural assessment, prototyping, DFM/DFA and system integration.
+- Mechanical design, 3D CAD modelling and FEM/FEA
+- Product architecture and system development
+- Prototyping, testing and validation
+- Design for Manufacturing and Assembly (DFM/DFA)
+- Technical drawings, tolerances and BOM management
+- Supplier coordination and product development management
+- Electric powertrain integration
 
-**Selected projects**
+**Technologies:** Siemens NX · SolidWorks · ANSYS · CAD · FEM/FEA
 
-- **[Italdron Drake — airframe design and CAD reconstruction](https://github.com/luca-fiumana-eng/drake-airframe-mechanical-design)** — Designed by me and assigned to Italdron. The repository documents the airframe, prototype history, FreeCAD/STEP reconstruction, 2014 patent material and CAM archive. I prepared the archived CAM programs independently as part of the mechanical-design work. See the [patent feature map](https://github.com/luca-fiumana-eng/drake-airframe-mechanical-design/blob/main/references/patent/README.md) and [Italdron article](https://www.italdron.com/it/news/italdron-protagonista-di-multirotor-world-con-drake/).
-- **[QV3 electric powertrain and rear swing-arm development](https://github.com/luca-fiumana-eng/qv3-electric-powertrain-integration)** — Electric conversion, mechanical integration and FEM-driven swing-arm design iteration.
-- **[Four-wheel electric vehicle feasibility study](https://github.com/luca-fiumana-eng/vehicle-feasibility-study)** — Vehicle architecture, packaging, FEM, ergonomics and integration assessment.
-- **[Intelligent suspension system](https://github.com/luca-fiumana-eng/intelligent-suspension-system)** — Patented electromechanical tilt-locking system for three- and four-wheel scooters.
+---
 
-**Methods and tools:** Siemens NX · SolidWorks · ANSYS · CAD · FEM/FEA · DFM/DFA
+## 02 - ROBOTICS & MECHATRONICS
 
-## 02 Robotics & Mechatronics
+- UAV design and development
+- Mechanical and electromechanical system integration
+- Sensors, actuators and control systems
+- Dynamic modelling and control algorithms
+- Hardware-in-the-Loop (HIL) testing
+- Embedded systems integration
+- MATLAB / Simulink
 
-Rigid-body dynamics, sensing and actuation, embedded integration, control design and MATLAB/Simulink modelling.
+**Technologies:** MATLAB · Simulink · Python · C++ · Control Systems
 
-**Selected projects**
+---
 
-- **[Quadrotor wind-disturbance controller](https://github.com/luca-fiumana-eng/quadrotor-wind-disturbance-control)** — Six-degree-of-freedom model, LQR synthesis, position-integral action, wind-disturbance channels and Simulink documentation. The academic baseline is a symmetric four-rotor quadcopter; the [thesis is archived by the University of Bologna in AMS AlmaDL](https://amslaurea.unibo.it/id/eprint/7013/).
-- **Drake controller adaptation** — The same four-rotor control logic was applied to Drake by adapting vehicle-specific parameters, including mass, inertia, geometry and reference attitude. The [mechanical platform](https://github.com/luca-fiumana-eng/drake-airframe-mechanical-design) and [controller model](https://github.com/luca-fiumana-eng/quadrotor-wind-disturbance-control) are documented in linked repositories.
-- **[Intelligent suspension system](https://github.com/luca-fiumana-eng/intelligent-suspension-system)** — Embedded control, sensors, actuators and vehicle integration.
+## 03 - DATA SCIENCE & MACHINE LEARNING
 
-**Methods and tools:** MATLAB · Simulink · Python · C++ · embedded systems · control systems
+- Predictive modelling and statistical analysis
+- Time-series forecasting
+- Classification and anomaly detection
+- Feature engineering and model evaluation
+- Optimisation and data-driven decision making
+- Data preparation and ETL pipelines
 
-## 03 Data Science & Machine Learning
+**Technologies:** Python · SQL · Pandas · NumPy · Scikit-learn · XGBoost · TensorFlow · Statsmodels
 
-Time-series forecasting, statistical analysis, classification, anomaly detection, feature engineering, model evaluation and ETL.
+---
 
-Selected analytical work includes government bond yield-curve forecasting using Nelson–Siegel factors, SARIMAX, tree-based models, neural networks and adaptive Kalman fusion, alongside churn prediction and financial anomaly detection.
+## 04 - ARTIFICIAL INTELLIGENCE
 
-**Methods and tools:** Python · SQL · Pandas · NumPy · scikit-learn · XGBoost · TensorFlow · statsmodels
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI agents and tool calling
+- Embeddings and vector databases
+- AI application development
+- MLOps and model lifecycle management
 
-## 04 Artificial Intelligence
+**Technologies:** Python · LangChain · LLMs · MLflow · Git · Docker
 
-Large language models, retrieval-augmented generation, AI agents, embeddings, vector databases and model lifecycle practices.
+---
 
-**Methods and tools:** Python · LangChain · LLMs · MLflow · Git · Docker
+# SELECTED PROJECTS
 
-## Education
+## Mechanical Engineering
 
-- **Executive Master in Data Management & Business Analytics** — EDHEC Business School
-- **Professional Certificate in Data Science — Advanced Statistics** — Bocconi University
-- **Engineering Degree** — University of Bologna
+**[UAV Carbon-Fibre Airframe Design](https://github.com/luca-fiumana-eng/drake-airframe-mechanical-design)**
+
+Independent design and development of an innovative carbon-fibre UAV airframe, from initial concept to physical prototype.
+
+**[Intelligent Suspension System](https://github.com/luca-fiumana-eng/intelligent-suspension-system)**
+
+Conception, design and development of a patented intelligent suspension system for three- and four-wheeled vehicles, integrating mechanical components, inertial sensors, electronic control and actuators.
+
+**[Electric Powertrain Integration](https://github.com/luca-fiumana-eng/qv3-electric-powertrain-integration)**
+
+Mechanical and electrical integration of electric powertrains into vehicles originally designed with internal combustion engines.
+
+**[Four-wheel Electric Vehicle Feasibility Study](https://github.com/luca-fiumana-eng/vehicle-feasibility-study)**
+
+Vehicle architecture, modular chassis, packaging and system-integration assessment.
+
+## Robotics & Mechatronics
+
+**[UAV Wind Compensation Control](https://github.com/luca-fiumana-eng/quadrotor-wind-disturbance-control)**
+
+Development of a quadrotor control system designed to compensate for wind disturbances, as part of my Master's thesis.
+
+- [Master's thesis - University of Bologna](https://amslaurea.unibo.it/id/eprint/7013/)
+
+**[Patented UAV Arm Deployment Mechanism](https://github.com/luca-fiumana-eng/drake-airframe-mechanical-design/blob/main/references/patent/README.md)**
+
+Design and development of a patented mechanical deployment mechanism for a UAV platform.
+
+**[UAV Drake Platform](https://github.com/luca-fiumana-eng/drake-airframe-mechanical-design)**
+
+I also prepared the archived CAM programs independently as part of this mechanical-design work.
+
+- [Italdron - Drake project](https://www.italdron.com/it/news/italdron-protagonista-di-multirotor-world-con-drake/)
+
+## Data Science & Machine Learning
+
+**Government Bond Yield Curve Forecasting**
+
+Financial time-series forecasting using Nelson-Siegel factor extraction, Random Forest, XGBoost, neural networks, SARIMAX and adaptive Kalman fusion.
+
+**Customer Churn Prediction**
+
+Predictive modelling to identify customer churn risk and support data-driven retention strategies.
+
+**Financial Anomaly Detection**
+
+Machine Learning approaches for identifying anomalous patterns in financial data.
+
+---
+
+# EDUCATION
+
+- **Executive Master in Data Management & Business Analytics** - EDHEC Business School
+- **Professional Certificate in Data Science - Advanced Statistics** - Bocconi University
+- **Engineering Degree** - University of Bologna
+
+---
+
+
