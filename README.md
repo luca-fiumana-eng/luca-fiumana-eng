@@ -2,14 +2,6 @@
 
 ### Mechanical Engineering · Robotics & Mechatronics · Data Science & AI
 
-<p align="center">
-  <a href="#01-mechanical-engineering-product-development">Mechanical engineering</a> ·
-  <a href="#02-robotics-mechatronics">Robotics & control</a> ·
-  <a href="#03-data-science-machine-learning">Data science</a> ·
-  <a href="#04-artificial-intelligence">AI</a> ·
-  <a href="#education">Education</a>
-</p>
-
 <p align="center"><strong>Engineering from physical architecture to models, control systems and data-driven analysis.</strong></p>
 
 Mechanical engineer with 10+ years of experience in product development, R&D and mechanical design. My work spans UAVs, mechatronics, vehicle systems and electric powertrain integration, with additional applied work and advanced study in Data Science and Business Analytics.
