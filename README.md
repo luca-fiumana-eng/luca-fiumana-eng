@@ -1,7 +1,7 @@
 # Luca Fiumana
 **Mechanical Engineering · Robotics & Mechatronics · Data Science & AI**
 
-I am an engineer with 10+ years of experience in mechanical design, R&D, and mechatronics, combined with hands-on work in Data Science, Machine Learning, and AI systems. My background spans the full product lifecycle—from 3D CAD, FEA, and physical prototyping to predictive modelling, time-series forecasting, and LLM-based applications.
+I am an engineer with over 10 years of experience in mechanical design, R&D, and mechatronics, combined with hands-on work in Data Science, Machine Learning, and AI systems. My work spans the full lifecycle: from 3D CAD, FEA, and physical prototyping to predictive modelling, time-series forecasting, and LLM-based applications.
 
 ---
 
@@ -36,21 +36,24 @@ I am an engineer with 10+ years of experience in mechanical design, R&D, and mec
 
 ## Selected Projects
 
-### Mechanical Engineering & Mechatronics
-- **Italdron Drake UAV Platform** — End-to-end design and development of a carbon-fibre UAV airframe and patented arm deployment mechanism (Patent No. `102014902268992`), from concept and CAD/CAM preparation to physical prototype.
-- **Intelligent Suspension System** — Patented active suspension architecture for three- and four-wheeled vehicles integrating mechanical linkages, inertial sensors, electronic control, and actuators.
-- **Electric Powertrain Integration** — Mechanical and electrical conversion of internal-combustion vehicles to electric powertrains.
-- **Four-Wheel Electric Vehicle Feasibility Study** — Modular chassis architecture, packaging, and vehicle system-integration assessment.
-- **UAV Wind Compensation Control** *(Master's Thesis, University of Bologna)* — Quadrotor flight control system designed to reject external wind disturbances.
+### Mechanical Engineering
+- **[Italdron Drake: airframe design and CAD reconstruction](https://github.com/luca-fiumana-eng/drake-airframe-mechanical-design)** - Airframe design, prototype history, FreeCAD/STEP reconstruction, 2014 patent material, and archived CAM programs that I prepared independently as part of the mechanical design work. See the [patent feature map](https://github.com/luca-fiumana-eng/drake-airframe-mechanical-design/blob/main/references/patent/README.md) and the [Italdron article](https://www.italdron.com/it/news/italdron-protagonista-di-multirotor-world-con-drake/).
+- **[QV3 electric powertrain and rear swing-arm development](https://github.com/luca-fiumana-eng/qv3-electric-powertrain-integration)** - Electric powertrain conversion, mechanical integration, and FEM-driven swing-arm design iterations.
+- **[Four-wheel electric vehicle feasibility study](https://github.com/luca-fiumana-eng/vehicle-feasibility-study)** - Vehicle architecture, modular chassis, packaging, FEM, ergonomics, and system integration assessment.
+- **[Patented UAV arm deployment mechanism](https://github.com/luca-fiumana-eng/drake-airframe-mechanical-design/blob/main/references/patent/README.md)** - Mechanical deployment mechanism designed for a UAV platform.
+
+### Robotics & Mechatronics
+- **[Quadrotor wind-disturbance controller](https://github.com/luca-fiumana-eng/quadrotor-wind-disturbance-control)** - 6-DoF quadrotor model, LQR synthesis, position-integral action, wind-disturbance channels, and Simulink documentation based on my Master's thesis ([archived on AMS AlmaDL, University of Bologna](https://amslaurea.unibo.it/id/eprint/7013/)).
+- **[Intelligent suspension system](https://github.com/luca-fiumana-eng/intelligent-suspension-system)** - Patented electromechanical tilt-locking and suspension system for three- and four-wheeled vehicles, combining mechanical linkages, inertial sensors, electronic control, and actuators.
 
 ### Data Science & Machine Learning
-- **Government Bond Yield Curve Forecasting** — Multi-model forecasting pipeline combining Nelson-Siegel factor extraction, SARIMAX, Random Forest, XGBoost, neural networks, and adaptive Kalman fusion.
-- **Customer Churn Prediction** — Supervised ML pipeline to estimate churn probability and identify key behavioural drivers.
-- **Financial Anomaly Detection** — Unsupervised and supervised models to detect irregular transaction patterns in financial datasets.
+- **Government Bond Yield Curve Forecasting** - Multi-model forecasting pipeline combining Nelson-Siegel factor extraction, SARIMAX, Random Forest, XGBoost, neural networks, and adaptive Kalman fusion.
+- **Customer Churn Prediction** - Supervised ML pipeline to estimate churn probability and surface the main behavioural drivers.
+- **Financial Anomaly Detection** - Supervised and unsupervised models to flag irregular patterns in financial data.
 
 ---
 
 ## Education
-- **Executive Master in Data Management & Business Analytics** — EDHEC Business School
-- **Professional Certificate in Data Science & Advanced Statistics** — Bocconi University
-- **Engineering Degree** — University of Bologna
+- **Executive Master in Data Management & Business Analytics** - EDHEC Business School
+- **Professional Certificate in Data Science & Advanced Statistics** - Bocconi University
+- **Engineering Degree** - University of Bologna
