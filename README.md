@@ -21,6 +21,7 @@ I am an engineer with over 10 years of experience in mechanical design, R&D, and
 **Stack:** MATLAB · Simulink · Python · C++ · Control Systems
 
 ### 03 · Data Science & Machine Learning
+- [Philippine government yield curve forecasting](https://github.com/luca-fiumana-eng/philippine-yield-curve-forecasting) · Weekly forecasts across eleven maturities with adaptive Kalman fusion and walk-forward benchmarks.
 - Time-series forecasting, classification, and anomaly detection
 - Feature engineering, statistical modelling, and mathematical optimisation
 - ETL pipelines and data preparation  
@@ -47,7 +48,7 @@ I am an engineer with over 10 years of experience in mechanical design, R&D, and
 - **[Intelligent suspension system](https://github.com/luca-fiumana-eng/intelligent-suspension-system)** - Patented electromechanical tilt-locking and suspension system for three- and four-wheeled vehicles, combining mechanical linkages, inertial sensors, electronic control, and actuators.
 
 ### Data Science & Machine Learning
-- **Government Bond Yield Curve Forecasting** - Multi-model forecasting pipeline combining Nelson-Siegel factor extraction, SARIMAX, Random Forest, XGBoost, neural networks, and adaptive Kalman fusion.
+- **[Philippine government yield curve forecasting](https://github.com/luca-fiumana-eng/philippine-yield-curve-forecasting)** - XGBoost and SARIMAX forecasts with adaptive Kalman weights, archived predictions and reproducible benchmark tests.
 - **Customer Churn Prediction** - Supervised ML pipeline to estimate churn probability and surface the main behavioural drivers.
 - **Financial Anomaly Detection** - Supervised and unsupervised models to flag irregular patterns in financial data.
 
