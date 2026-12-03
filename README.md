@@ -21,6 +21,7 @@ I am an engineer with over 10 years of experience in mechanical design, R&D, and
 **Stack:** MATLAB · Simulink · Python · C++ · Control Systems
 
 ### 03 · Data Science & Machine Learning
+- [Fiber strength process monitoring](https://github.com/luca-fiumana-eng/fiber-strength-process-monitoring) · Regression diagnostics and sequential alarms for production measurements.
 - [Philippine government yield curve forecasting](https://github.com/luca-fiumana-eng/philippine-yield-curve-forecasting) · Weekly forecasts across eleven maturities with adaptive Kalman fusion and walk-forward benchmarks.
 - Time-series forecasting, classification, and anomaly detection
 - Feature engineering, statistical modelling, and mathematical optimisation
